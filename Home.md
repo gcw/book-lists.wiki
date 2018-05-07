@@ -14,6 +14,11 @@
 13. Siddhartha -- Hermann Hesse
 14. The Lightning Thief -- Rick Riordan
 15. The Hunger Games -- Suzanne Collins
-
+16. The Diary of a Young Girl -- Anne Frank
+17. The Story of My Life -- Helen Keller
+18. The Scarlet Letter -- Nathaniel Hawthorne
+19. Three Musketeers -- Alexandre Dumas
+20. The Count of Monte Cristo -- Alexandre Dumas
+21. Adventures of Huckleberry Finn -- Mark Twain
 
 
