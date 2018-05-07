@@ -10,4 +10,8 @@
 9. 1984 -- George Orwell
 10. Animal Farm -- George Orwell
 11. The Lion, the Witch and the Wardrobe -- C. S. Lewis
+12. To Kill a Mockingbird -- Harper Lee
+13. Siddhartha -- Hermann Hesse
+14. The Lightning Thief -- Rick Riordan
+
 
