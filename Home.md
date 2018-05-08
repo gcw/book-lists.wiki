@@ -20,5 +20,9 @@
 19. Three Musketeers -- Alexandre Dumas
 20. The Count of Monte Cristo -- Alexandre Dumas
 21. Adventures of Huckleberry Finn -- Mark Twain
-
+22. Oliver Twist -- Charles Dickens
+23. A Christmas Carol -- Charles Dickens
+23. The Catcher in the Rye -- J. D. Sallinger
+24. The Legend of Sleepy Hollow -- Washington Irving
+25. 
 
